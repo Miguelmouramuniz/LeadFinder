@@ -40,3 +40,4 @@ main[data-page]::before{content:"";position:absolute;top:0;left:0;right:0;height
 
 .chat-site{display:grid;gap:8px;width:100%;margin-top:8px}.chat-site iframe{width:100%;height:520px;border:1px solid #ffffff1f;border-radius:16px;background:#000}.msg:has(.chat-site){width:100%;max-width:100%}
 .composer{flex-wrap:wrap}.composer .attach{font-size:24px;cursor:pointer}.composer .attach input{display:none}.thumbs{display:flex;gap:8px;width:100%;overflow-x:auto}.thumbs button{padding:0;border:1px solid var(--line);border-radius:10px;background:none;flex:none}.thumbs img{display:block;width:56px;height:56px;object-fit:cover;border-radius:9px}
+body:has(main[data-page=chat]) .to-top{display:none}
